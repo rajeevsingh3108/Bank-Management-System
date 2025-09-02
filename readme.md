@@ -130,7 +130,7 @@ db.pass=YOUR_PASSWORD
 
 ---
 
-## 👨‍💻 Developer
+## 👨‍💻 Developers 
 
 - **Rajeev Singh**  
   📧 [singhrajeev2531@gmail.com]  
